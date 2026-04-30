@@ -1,10 +1,6 @@
 import { Injectable } from '@nestjs/common';
+import type { Product } from './products.interface'
 
-interface Product {
-	id: number;
-	name: string;
-	quantity: number;
-}
 
 @Injectable()
 export class ProductsService {
